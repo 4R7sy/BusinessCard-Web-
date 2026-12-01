@@ -1,0 +1,46 @@
+.BusinessCardAll{
+    margin-top: 170px;
+}
+
+.topPart{
+    background: #6ba292;
+    padding: 10px 20px 0px 20px;
+    width: 550px;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    border-top: 2px dotted #90708c;
+    border-left: 2px dotted #90708c;
+    border-right: 2px dotted #90708c;
+    margin: 0px auto;
+}
+
+.bottomPart{
+    display: flex;
+    justify-content: space-around;
+    background: #91C7B1;
+    width: 550px;
+    height: 300px;
+    padding: 25px 20px 20px 20px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    margin: 0px auto;
+    border-bottom: 2px dotted #6ba292;
+    border-left: 2px dotted #6ba292;
+    border-right: 2px dotted #6ba292;
+}
+
+.profileIMG{
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+    display: block;
+    border: 3px dotted #cca43b;
+
+}
+
+.texts{
+    font-size:xx-large;
+    text-align: center;
+    color: #1B2220;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
